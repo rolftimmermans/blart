@@ -2,12 +2,14 @@
 
 #[cfg(feature = "std")]
 mod pretty_printer;
+#[cfg(feature = "std")]
 mod tree_stats;
 #[cfg(feature = "std")]
 mod well_formed;
 
 #[cfg(feature = "std")]
 pub use pretty_printer::*;
+#[cfg(feature = "std")]
 pub use tree_stats::*;
 #[cfg(feature = "std")]
 pub use well_formed::*;
