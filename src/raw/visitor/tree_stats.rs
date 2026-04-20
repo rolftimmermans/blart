@@ -1,5 +1,5 @@
 use core::{fmt, ops::Add};
-use std::{collections::HashMap, vec::Vec};
+use alloc::{collections::HashMap, vec::Vec};
 
 use crate::{
     allocator::Allocator,
